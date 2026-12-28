@@ -109,7 +109,7 @@
   .look-dot{width:7px;height:7px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.24);cursor:pointer;transition:width .25s ease,background .25s ease}
   .look-dot[aria-selected="true"]{width:22px;border-radius:99px;background:linear-gradient(135deg,#ffe9a8,#c9a24a)}
   .look-video{width:100%;max-width:320px;display:grid;gap:10px;justify-items:center}
-  .look-video video{width:100%;aspect-ratio:1/1;border-radius:20px;background:#04140f;box-shadow:0 26px 46px -32px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.09);display:block}
+  .look-video video{width:100%;height:auto;aspect-ratio:1/1;border-radius:20px;background:#04140f;box-shadow:0 26px 46px -32px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.09);display:block}
   .look-video p{font-size:12px;color:rgba(255,255,255,.55);font-weight:600}
 
   /* ============ sections ============ */
@@ -297,7 +297,7 @@
           </div>
         </div>
         <div class="look-video reveal">
-          <video id="app-tour" controls playsinline preload="none" poster="app-tour-poster.jpg" width="1080" height="1080">
+          <video id="app-tour" controls playsinline preload="metadata" poster="app-tour-poster.jpg">
             <source src="app-tour.mp4" type="video/mp4" />
             متصفحك مش بيدعم الفيديو.
           </video>
