@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://farag22.github.io/tuktuk-qalyubia/sitemap.xml

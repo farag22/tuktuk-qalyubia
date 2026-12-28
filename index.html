@@ -11,6 +11,36 @@
 <meta property="og:description" content="اطلب توكتوك أو موتوسيكل جوّه القليوبية. السعر بيظهر قبل الطلب، والكابتن على الخريطة، والدفع كاش بعد الوصول." />
 <meta property="og:image" content="app-home.jpg" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Crect width=%2748%27 height=%2748%27 rx=%2712%27 fill=%27%230a3c2c%27/%3E%3Crect x=%2711%27 y=%2726%27 width=%2726%27 height=%275.4%27 rx=%271.8%27 fill=%27none%27 stroke=%27%23ffe9a8%27 stroke-width=%272%27/%3E%3Ccircle cx=%2717%27 cy=%2733.4%27 r=%272.6%27 fill=%27%23e3c07a%27/%3E%3Ccircle cx=%2731%27 cy=%2733.4%27 r=%272.6%27 fill=%27%23e3c07a%27/%3E%3C/svg%3E" />
+<link rel="canonical" href="https://farag22.github.io/tuktuk-qalyubia/" />
+<meta property="og:url" content="https://farag22.github.io/tuktuk-qalyubia/" />
+<meta property="og:site_name" content="توكتوك القليوبية" />
+<meta property="og:locale" content="ar_EG" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" sizes="192x192" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "توكتوك القليوبية",
+  "alternateName": "TukTuk Qalyubia",
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "Android",
+  "inLanguage": "ar",
+  "url": "https://farag22.github.io/tuktuk-qalyubia/",
+  "downloadUrl": "https://github.com/farag22/review/releases/download/apk-1.6-16/sahil-drive-rider-1.6.apk",
+  "description": "تطبيق لطلب التوكتوك والموتوسيكل جوّه محافظة القليوبية: السعر بيظهر قبل تأكيد الرحلة، وتتابع الكابتن على الخريطة، وتدفع كاش بعد الوصول.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EGP" },
+  "areaServed": { "@type": "AdministrativeArea", "name": "محافظة القليوبية، مصر" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "توكتوك القليوبية",
+    "url": "https://farag22.github.io/tuktuk-qalyubia/",
+    "logo": "https://farag22.github.io/tuktuk-qalyubia/favicon.png",
+    "contactPoint": { "@type": "ContactPoint", "telephone": "+201003454288", "contactType": "customer support", "availableLanguage": ["ar"] }
+  }
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -111,6 +141,15 @@
   .look-video{width:100%;max-width:320px;display:grid;gap:10px;justify-items:center}
   .look-video video{width:100%;height:auto;aspect-ratio:1/1;border-radius:20px;background:#04140f;box-shadow:0 26px 46px -32px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.09);display:block}
   .look-video p{font-size:12px;color:rgba(255,255,255,.55);font-weight:600}
+
+  /* ============ captains ============ */
+  .cap-box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:26px;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.8;color:rgba(255,255,255,.82)}
+  .cap-box b{color:var(--gold-light)}
+  .cap-box .btn{height:48px;padding:0 22px;font-size:14px;flex:0 0 auto}
+  #captains .card h3{color:var(--ink)}
+  #captains .card p{color:rgba(11,31,24,.72)}
+  .cap-note{margin-top:14px;font-size:12px;color:rgba(255,255,255,.5);text-align:center}
+  @media(max-width:520px){.cap-box{justify-content:center;text-align:center}.cap-box .btn{width:100%}}
 
   /* ============ sections ============ */
   section{padding-block:var(--pad)}
@@ -250,6 +289,7 @@
       <a href="#features">المميزات</a>
       <a href="#how">إزاي بيشتغل</a>
       <a href="#offers">العروض</a>
+      <a href="#captains">للكباتن</a>
       <a href="#faq">أسئلة</a>
       <a class="cta" href="#download">حمّل التطبيق</a>
     </nav>
@@ -394,6 +434,43 @@
     </div>
   </section>
 
+  <section id="captains" style="background:linear-gradient(180deg,#06251c,#04140f);color:#fff">
+    <div class="wrap">
+      <div class="sec-head reveal" style="margin-inline:auto;text-align:center;max-width:34em">
+        <span class="kicker" style="color:var(--gold-light)">للكباتن</span>
+        <h2 style="color:#fff">عندك توكتوك أو موتوسيكل؟ اشتغل معانا</h2>
+        <p class="lead" style="color:rgba(255,255,255,.7)">سجّل كابتن من التطبيق في دقيقتين، وفريق الإدارة بيراجع الحساب ويفعّله.</p>
+      </div>
+      <div class="cards c3" style="margin-top:26px">
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg></div>
+          <h3>طلبات قريبة منك</h3>
+          <p>الطلب بيوصل لأقرب كابتن فاضي في منطقتك، وتشوف نقطة الاستلام والوجهة قبل ما تقبل.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.4" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.6V12l3 1.9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>اشتغل في وقتك</h3>
+          <p>تفتح التطبيق وتستقبل طلبات لما تكون فاضي، وتقفل لما تحب. مفيش مواعيد ثابتة.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="13" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 11h18" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="15" r="1.4" fill="currentColor"/></svg></div>
+          <h3>أرباحك واضحة</h3>
+          <p>كل رحلة بتوريك السعر والعمولة والصافي قبل ما تقبلها، وتتابع أرباح اليوم من التطبيق.</p>
+        </article>
+      </div>
+      <div class="cap-box reveal">
+        <div>
+          <b>العمولة:</b> أول أسبوع بدون عمولة للكابتن الجديد. بعد كده العمولة بتظهر على كل رحلة قبل ما تقبلها.
+        </div>
+        <a class="btn btn-gold" href="https://review-sandy-tau.vercel.app/captain/signup" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m0 0 5-5m-5 5-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          سجّل كابتن
+        </a>
+      </div>
+      <p class="cap-note reveal">محتاج رخصة ومركبة سليمة · الحساب بيتفعّل بعد موافقة الإدارة · لو عندك سؤال كلّمنا على واتساب.</p>
+    </div>
+  </section>
+
   <section id="download" style="background:var(--paper)">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -496,7 +573,7 @@
             </div>
             <div class="msg" id="form-msg" role="status" aria-live="polite"></div>
             <button class="btn btn-green" id="submit-btn" type="submit">إنشاء الحساب</button>
-            <p class="terms">بالضغط على إنشاء الحساب أنت موافق على <a href="https://review-sandy-tau.vercel.app/terms" target="_blank" rel="noopener">شروط الاستخدام</a> و<a href="https://review-sandy-tau.vercel.app/privacy" target="_blank" rel="noopener">سياسة الخصوصية</a>.</p>
+            <p class="terms">بالضغط على إنشاء الحساب أنت موافق على <a href="terms.html">شروط الاستخدام</a> و<a href="privacy.html">سياسة الخصوصية</a>.</p>
           </form>
 
           <div class="success" id="success-box" hidden>
@@ -573,6 +650,7 @@
           <a href="#download">تحميل تطبيق الراكب</a>
           <a href="#download">تحميل تطبيق الكابتن</a>
           <a href="#signup">تسجيل حساب جديد</a>
+          <a href="#captains">انضم كابتن</a>
           <a href="#offers">العروض</a>
         </div>
       </div>
@@ -585,8 +663,9 @@
           </a>
           <!-- رقم فرج الشخصي: امسح السطر اللي تحته لو عايز تشيله من الصفحة -->
           <a class="cl" data-owner-phone href="tel:+201115413154"><span>01115413154</span></a>
-          <a href="https://review-sandy-tau.vercel.app/terms" target="_blank" rel="noopener">شروط الاستخدام</a>
-          <a href="https://review-sandy-tau.vercel.app/privacy" target="_blank" rel="noopener">سياسة الخصوصية</a>
+          <a href="terms.html">شروط الاستخدام</a>
+          <a href="privacy.html">سياسة الخصوصية</a>
+          <a href="delete-account.html">حذف الحساب</a>
         </div>
       </div>
     </div>
