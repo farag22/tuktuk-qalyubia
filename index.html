@@ -81,27 +81,36 @@
   .hero{position:relative;color:#fff;background:var(--green-950);overflow:hidden}
   .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 85% at 76% 4%,rgba(15,138,99,.34),rgba(15,138,99,0) 60%);pointer-events:none}
   .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 70% at 10% 100%,rgba(227,192,122,.12),rgba(227,192,122,0) 62%);pointer-events:none}
-  .hero .inner{position:relative;z-index:2;display:grid;gap:36px;padding-block:clamp(40px,8vw,80px) clamp(48px,9vw,88px)}
-  @media(min-width:900px){.hero .inner{grid-template-columns:1.08fr .92fr;align-items:center;gap:56px}}
+  .hero .inner{position:relative;z-index:2;display:grid;gap:0;max-width:44em;margin-inline:auto;text-align:center;padding-block:clamp(44px,9vw,88px) clamp(44px,8vw,76px)}
   .hero .tag{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border-radius:99px;background:rgba(255,233,168,.1);border:1px solid rgba(255,233,168,.3);color:var(--gold-light);font-size:12px;font-weight:800}
   .hero .tag i{width:6px;height:6px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.22)}
   .hero h1{margin-top:20px}
   .hero h1 em{font-style:normal;background:linear-gradient(100deg,#ffe9a8,#fffdf3 42%,#d8b061 66%,#ffe9a8);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
   @keyframes shine{to{background-position:-220% 0}}
-  .hero .sub{margin-top:18px;color:rgba(255,255,255,.76);font-size:clamp(15px,3.7vw,17px);line-height:1.85;max-width:30em}
-  .hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .hero .sub{margin:18px auto 0;color:rgba(255,255,255,.76);font-size:clamp(15px,3.7vw,17px);line-height:1.85;max-width:30em}
+  .hero .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
   .hero .micro{margin-top:14px;font-size:12px;color:rgba(255,255,255,.5)}
 
-  /* phone mockup */
-  .phone{position:relative;width:min(300px,78vw);margin-inline:auto;border-radius:38px;padding:9px;background:linear-gradient(160deg,#12352a,#04140f 60%);box-shadow:0 40px 70px -40px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.08)}
-  .phone::before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:74px;height:5px;border-radius:99px;background:rgba(255,255,255,.18);z-index:3}
-  .phone img{border-radius:30px;width:100%}
-  .phone .glow{position:absolute;inset:-14% -18%;border-radius:50%;background:radial-gradient(circle,rgba(227,192,122,.16),transparent 62%);z-index:-1}
-  .float-chip{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:9px 13px;font-size:11.5px;font-weight:800;box-shadow:0 18px 30px -18px rgba(0,0,0,.55);display:flex;align-items:center;gap:7px}
-  .float-chip b{color:var(--green-700);font-size:14px}
-  .float-chip.a{top:16%;inset-inline-start:-6%}
-  .float-chip.b{bottom:14%;inset-inline-end:-4%}
-  @media(max-width:420px){.float-chip.a{inset-inline-start:0}.float-chip.b{inset-inline-end:0}}
+  /* ============ app look (small rotating phones + video) ============ */
+  .applook{background:linear-gradient(180deg,#04140f 0%,#06251c 100%);color:#fff;padding-block:clamp(38px,7vw,64px);border-top:1px solid rgba(255,255,255,.06)}
+  .applook .sec-head{margin-inline:auto;text-align:center;max-width:34em}
+  .applook h2{color:#fff;font-size:clamp(21px,4.6vw,27px)}
+  .applook .lead{color:rgba(255,255,255,.66);margin-top:10px;font-size:14px;line-height:1.8}
+  .look{display:grid;gap:26px;margin-top:26px;align-items:center;justify-items:center}
+  @media(min-width:880px){.look{grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:48px;justify-items:start}}
+  .look-side{width:100%;display:grid;justify-items:center;gap:14px}
+  .look-stage{position:relative;width:176px;height:287px}
+  .mini{position:absolute;inset:0;padding:5px;border-radius:26px;background:linear-gradient(160deg,#143a2e,#05170f 62%);box-shadow:0 28px 50px -30px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.1);opacity:0;transform:scale(.96);transition:opacity .45s ease,transform .45s ease;pointer-events:none;overflow:hidden}
+  .mini.on{opacity:1;transform:none;pointer-events:auto}
+  .mini img{width:100%;height:100%;object-fit:cover;border-radius:21px;display:block}
+  .look-cap{min-height:44px;max-width:19em;text-align:center;font-size:13.5px;line-height:1.75;color:rgba(255,255,255,.82);font-weight:600}
+  .look-cap b{color:var(--gold-light);font-weight:900}
+  .look-dots{display:flex;gap:7px}
+  .look-dot{width:7px;height:7px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.24);cursor:pointer;transition:width .25s ease,background .25s ease}
+  .look-dot[aria-selected="true"]{width:22px;border-radius:99px;background:linear-gradient(135deg,#ffe9a8,#c9a24a)}
+  .look-video{width:100%;max-width:320px;display:grid;gap:10px;justify-items:center}
+  .look-video video{width:100%;aspect-ratio:1/1;border-radius:20px;background:#04140f;box-shadow:0 26px 46px -32px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.09);display:block}
+  .look-video p{font-size:12px;color:rgba(255,255,255,.55);font-weight:600}
 
   /* ============ sections ============ */
   section{padding-block:var(--pad)}
@@ -263,13 +272,37 @@
         </div>
         <p class="micro rise d4">أندرويد · تحميل مباشر · مجاني</p>
       </div>
-      <div class="rise d2" style="position:relative">
-        <div class="phone">
-          <span class="glow"></span>
-          <img src="app-home.jpg" alt="شاشة التطبيق: الخريطة واختيار توكتوك أو موتوسيكل" width="600" height="1299" />
+    </div>
+  </section>
+
+  <section class="applook" id="app-look">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" style="color:var(--gold-light)">جوّه التطبيق</span>
+        <h2>شوف التطبيق قبل ما تحمّله</h2>
+        <p class="lead">تلات شاشات حقيقية من التطبيق — بتتبدل لوحدها.</p>
+      </div>
+      <div class="look">
+        <div class="look-side reveal">
+          <div class="look-stage">
+            <div class="mini on"><img src="shot-request.jpg" alt="شاشة تحديد الوجهة في التطبيق" width="480" height="764" /></div>
+            <div class="mini"><img src="shot-price.jpg" alt="شاشة اختيار نوع الرحلة والسعر: توكتوك ١٢ ج.م وموتوسيكل ١١ ج.م" width="480" height="644" loading="lazy" /></div>
+            <div class="mini"><img src="shot-confirm.jpg" alt="شاشة تأكيد الرحلة والدفع نقدًا" width="480" height="619" loading="lazy" /></div>
+          </div>
+          <p class="look-cap" id="look-cap" aria-live="polite"></p>
+          <div class="look-dots" role="tablist" aria-label="شاشات التطبيق">
+            <button class="look-dot" type="button" role="tab" aria-selected="true" aria-label="الشاشة ١"></button>
+            <button class="look-dot" type="button" role="tab" aria-selected="false" aria-label="الشاشة ٢"></button>
+            <button class="look-dot" type="button" role="tab" aria-selected="false" aria-label="الشاشة ٣"></button>
+          </div>
         </div>
-        <div class="float-chip a"><b>١٢ ج.م</b> سعر الرحلة</div>
-        <div class="float-chip b"><b>كاش</b> بعد الوصول</div>
+        <div class="look-video reveal">
+          <video id="app-tour" controls playsinline preload="none" poster="app-tour-poster.jpg" width="1080" height="1080">
+            <source src="app-tour.mp4" type="video/mp4" />
+            متصفحك مش بيدعم الفيديو.
+          </video>
+          <p>فيديو ٢٥ ثانية من شاشات التطبيق نفسه.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -325,12 +358,6 @@
               <h3>اركب وادفع</h3>
               <p>تابع الكابتن على الخريطة، وادفع كاش لما توصل.</p>
             </div>
-          </div>
-        </div>
-        <div class="reveal" style="position:relative">
-          <div class="phone" style="width:min(280px,74vw)">
-            <span class="glow"></span>
-            <img src="app-choose.jpg" alt="شاشة اختيار الرحلة: توكتوك ١٢ ج.م وموتوسيكل ١١ ج.م" width="600" height="1299" loading="lazy" />
           </div>
         </div>
       </div>
@@ -746,6 +773,36 @@
     form.reset();
     hideMsg();
   });
+})();
+</script>
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.mini'));
+  if(!slides.length) return;
+  var dots=[].slice.call(document.querySelectorAll('.look-dot'));
+  var capEl=document.getElementById('look-cap');
+  var caps=[
+    '<b>١ · اطلب من مكانك</b> — التطبيق بيلقط موقعك، وانت تحدد وجهتك.',
+    '<b>٢ · شوف السعر قبل ما تأكد</b> — توكتوك ١٢ ج.م · موتوسيكل ١١ ج.م.',
+    '<b>٣ · أكد وادفع كاش</b> — بتدفع للكابتن لما توصل.'
+  ];
+  var i=0,timer=null;
+  function show(n){
+    i=(n+slides.length)%slides.length;
+    slides.forEach(function(el,k){el.classList.toggle('on',k===i)});
+    dots.forEach(function(d,k){d.setAttribute('aria-selected',k===i?'true':'false')});
+    if(capEl) capEl.innerHTML=caps[i];
+  }
+  function stop(){if(timer){clearInterval(timer);timer=null;}}
+  function start(){
+    stop();
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    timer=setInterval(function(){show(i+1)},4200);
+  }
+  dots.forEach(function(d,k){d.addEventListener('click',function(){show(k);start();})});
+  var stage=document.querySelector('.look-stage');
+  if(stage){stage.addEventListener('mouseenter',stop);stage.addEventListener('mouseleave',start);stage.addEventListener('focusin',stop);}
+  show(0);start();
 })();
 </script>
 </body>
