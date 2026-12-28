@@ -328,6 +328,45 @@
   .sec-head h2{margin-top:var(--s2)}
   .sec-head .lead{margin-top:var(--s3)}
   @media(min-width:900px){.wrap{padding-inline:32px}}
+  /* ---- polish v2: unified icons + card/button craft ---- */
+  .card,.step,.offer,.form-card,.note{position:relative}
+  .card{background:linear-gradient(180deg,#ffffff,#fcfbf6);overflow:hidden}
+  .card::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,0) 34%);pointer-events:none}
+  .card .ic{background:linear-gradient(150deg,rgba(11,115,80,.13),rgba(227,192,122,.24));box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 1px 2px rgba(6,37,28,.07);color:var(--green-800)}
+  .card .ic svg{stroke-width:1.8}
+  .step .n{background:linear-gradient(160deg,#0d4633,#06251c);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 8px 16px -10px rgba(6,37,28,.7)}
+  .btn-gold{position:relative;overflow:hidden;background:linear-gradient(180deg,#f7dfa6,#e3c07a 46%,#cfa24c);box-shadow:0 14px 30px -16px rgba(201,162,74,.95),inset 0 1px 0 rgba(255,255,255,.6)}
+  .btn-gold::after{content:"";position:absolute;top:0;bottom:0;width:46%;left:-60%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.5),rgba(255,255,255,0));transform:skewX(-14deg);transition:left .65s cubic-bezier(.16,1,.3,1);pointer-events:none}
+  .btn-gold:hover::after{left:110%}
+  .btn-line{background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+  .offer{background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03));box-shadow:0 22px 44px -34px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.1)}
+  .offer::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(120% 60% at 84% 0%,rgba(255,233,168,.16),rgba(255,233,168,0) 62%);pointer-events:none}
+  .sec-head h2{letter-spacing:-.4px}
+  .sec-head .kicker{letter-spacing:.1px}
+  .form-card{background:linear-gradient(180deg,#ffffff,#fbfaf5);box-shadow:var(--sh-2),inset 0 1px 0 #fff}
+  .faq details{background:linear-gradient(180deg,#fff,#fcfbf6);transition:border-color .2s ease,box-shadow .2s ease}
+  .faq details[open]{border-color:var(--line-mid);box-shadow:var(--sh-1)}
+  @media(prefers-reduced-motion:reduce){.btn-gold::after{display:none}}
+  .in > .reveal{opacity:1;transform:none}
+  .offer h3{color:#fff}
+  .offer p{color:rgba(255,255,255,.84)}
+  .offer .until{color:var(--gold-light)}
+  @media(max-width:600px){
+    .card{padding:16px;border-radius:18px}
+    .card .ic{width:38px;height:38px;border-radius:11px;margin-bottom:9px}
+    .card .ic svg{width:19px;height:19px}
+    .card h3{font-size:16px}
+    .card p{margin-top:4px;font-size:13.5px;line-height:1.75}
+    .cards{gap:10px;margin-top:16px}
+    .step{padding:16px}
+    .offer{padding:16px}
+    .offer h3{font-size:18px}
+    .offer p{font-size:14px;line-height:1.7}
+    .form-card{padding:16px}
+    section{padding-block:clamp(28px,7vw,44px)}
+    .sec-head h2{font-size:clamp(24px,6.4vw,30px);line-height:1.3}
+    .sec-head .lead{margin-top:8px;font-size:14.5px;line-height:1.8}
+  }
 </style>
 </head>
 <body>
@@ -337,8 +376,8 @@
     <a class="brand" href="#top" aria-label="توكتوك القليوبية">
       <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
         <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0a3c2c" stroke="#e3c07a" stroke-width="1.6"/>
-        <path d="M11 27.5c0-2.6 1.7-4.3 4-5l3.6-4.9a6 6 0 0 1 4.8-2.4h4.9c2 0 3.8 1 4.9 2.7l2.4 3.6c2.2.5 4.1 2.1 4.3 4.6" stroke="#ffe9a8" stroke-width="2" stroke-linecap="round"/>
-        <rect x="11" y="26" width="26" height="5.4" rx="1.8" stroke="#ffe9a8" stroke-width="2"/>
+        <path d="M11 27.5c0-2.6 1.7-4.3 4-5l3.6-4.9a6 6 0 0 1 4.8-2.4h4.9c2 0 3.8 1 4.9 2.7l2.4 3.6c2.2.5 4.1 2.1 4.3 4.6" stroke="#ffe9a8" stroke-width="1.8" stroke-linecap="round"/>
+        <rect x="11" y="26" width="26" height="5.4" rx="1.8" stroke="#ffe9a8" stroke-width="1.8"/>
         <circle cx="17" cy="33.4" r="2.6" fill="#e3c07a"/><circle cx="31" cy="33.4" r="2.6" fill="#e3c07a"/>
       </svg>
       <span><b>توكتوك القليوبية</b><span>مشاوير القليوبية</span></span>
@@ -363,7 +402,7 @@
         <p class="sub rise d2">افتح التطبيق، حدد مكانك، وشوف سعر الرحلة والكابتن القريب على الخريطة. تدفع كاش بعد ما توصل.</p>
         <div class="actions rise d3">
           <a class="btn btn-gold" href="#download">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
             حمّل التطبيق
           </a>
           <a class="btn btn-line" href="#how">إزاي بيشتغل</a>
@@ -526,7 +565,7 @@
           <b>العمولة ١٠٪ بس</b>، أقل من أوبر وكريم. وأول أسبوع للكابتن الجديد بدون عمولة خالص.
         </div>
         <a class="btn btn-gold" href="https://review-sandy-tau.vercel.app/captain/signup" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m0 0 5-5m-5 5-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m0 0 5-5m-5 5-5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           سجّل كابتن
         </a>
       </div>
@@ -551,7 +590,7 @@
             <h3>تطبيق الراكب</h3>
             <p>تحدد مكانك، تشوف السعر، وتتابع الكابتن لحد بابك.</p>
             <a class="btn btn-gold" data-apk="rider" href="https://github.com/farag22/review/releases/download/apk-1.6-16/sahil-drive-rider-1.6.apk" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
               حمّل تطبيق الراكب
             </a>
             <div class="meta"><span>أندرويد · APK</span><span>الإصدار 1.6</span></div>
@@ -566,7 +605,7 @@
             <h3>تطبيق الكابتن</h3>
             <p>تستقبل الطلبات القريبة منك وتشتغل في وقتك.</p>
             <a class="btn btn-gold" data-apk="captain" href="https://github.com/farag22/review/releases/download/apk-1.6-16/sahil-drive-captain-1.6.apk" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
               حمّل تطبيق الكابتن
             </a>
             <div class="meta"><span>أندرويد · APK</span><span>الإصدار 1.6</span></div>
@@ -697,8 +736,8 @@
         <div class="brand" style="margin-bottom:12px">
           <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
             <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0a3c2c" stroke="#e3c07a" stroke-width="1.6"/>
-            <path d="M11 27.5c0-2.6 1.7-4.3 4-5l3.6-4.9a6 6 0 0 1 4.8-2.4h4.9c2 0 3.8 1 4.9 2.7l2.4 3.6c2.2.5 4.1 2.1 4.3 4.6" stroke="#ffe9a8" stroke-width="2" stroke-linecap="round"/>
-            <rect x="11" y="26" width="26" height="5.4" rx="1.8" stroke="#ffe9a8" stroke-width="2"/>
+            <path d="M11 27.5c0-2.6 1.7-4.3 4-5l3.6-4.9a6 6 0 0 1 4.8-2.4h4.9c2 0 3.8 1 4.9 2.7l2.4 3.6c2.2.5 4.1 2.1 4.3 4.6" stroke="#ffe9a8" stroke-width="1.8" stroke-linecap="round"/>
+            <rect x="11" y="26" width="26" height="5.4" rx="1.8" stroke="#ffe9a8" stroke-width="1.8"/>
             <circle cx="17" cy="33.4" r="2.6" fill="#e3c07a"/><circle cx="31" cy="33.4" r="2.6" fill="#e3c07a"/>
           </svg>
           <span><b>توكتوك القليوبية</b><span>مشاوير القليوبية</span></span>
@@ -951,12 +990,19 @@
 (function(){
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   /* stagger */
-  [].slice.call(document.querySelectorAll('.cards,.steps,.chips')).forEach(function(g){
+  var groups=[].slice.call(document.querySelectorAll('.cards,.steps,.chips'));
+  groups.forEach(function(g){
     [].slice.call(g.children).forEach(function(c,i){
       if(!c.classList.contains('reveal')){c.classList.add('reveal');}
       c.style.setProperty('--d',(i*90)+'ms');
     });
   });
+  if('IntersectionObserver' in window){
+    var gio=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); gio.unobserve(e.target); } });
+    },{rootMargin:'0px 0px -6% 0px',threshold:0.05});
+    groups.forEach(function(g){ gio.observe(g); });
+  } else { groups.forEach(function(g){ g.classList.add('in'); }); }
   /* 3D phone */
   var stage=document.querySelector('.look-stage'), side=document.querySelector('.look-side');
   if(stage&&side){
