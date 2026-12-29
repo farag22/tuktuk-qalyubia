@@ -337,7 +337,7 @@
     .nav-toggle{display:grid}
   }
   /* ============ صفحات داخلية ============ */
-  .page main{padding-top:clamp(6px,2vw,16px)}
+  .page main{padding-top:0}
   .page .hero .inner{padding-block:clamp(24px,5vw,46px) clamp(24px,4vw,40px)}
   .pagefoot{background:var(--green-950);color:#fff;padding-block:clamp(26px,6vw,42px)}
   .pagefoot .pf{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
